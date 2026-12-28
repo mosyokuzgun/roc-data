@@ -8,6 +8,6 @@ Roc uygulamasının indirdiği imzalı yer verisi: ülke paketleri ve düzeltmel
 
 ## Kaynaklar ve lisanslar
 
-OpenStreetMap katkıda bulunanlar (ODbL 1.0) · Kültür Envanteri (CC BY-SA 4.0) · Vikipedi (CC BY-SA 4.0) · Pleiades (CC BY 3.0) · Wikidata (CC0)
+OpenStreetMap katkıda bulunanlar (ODbL 1.0) · Kültür Envanteri (CC BY-SA 4.0) · Vikipedi (CC BY-SA 4.0) · Pleiades (CC BY 3.0) · Wikidata (CC0) · GeoNames (CC BY 4.0) · Almanya sınırları: © BKG (2025) dl-de/by-2-0
 
 OpenStreetMap'ten türetilen veriler ODbL 1.0 ile kullanılabilir.
